@@ -1,0 +1,27 @@
+# Keep all study inputs and outputs local.
+data/**
+!data/h5ad/
+!data/deseq2/
+!data/h5ad/README.md
+!data/deseq2/README.md
+results/**
+!results/.gitkeep
+*.h5ad
+*.loom
+*.h5
+*.mtx*
+*.csv*
+*.tsv*
+*.xlsx
+*.rds
+*.ipynb
+*.pdf
+*.png
+*.zip
+.env*
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
