@@ -1,6 +1,6 @@
 # Human brain endothelial cells in Sturge-Weber syndrome
 
-This workflow compares brain endothelial cells (ECs) from Sturge-Weber syndrome (SWS) and control (Ctrl) tissue. It starts with a processed single-cell RNA-seq dataset and uses the original EC clusters and embedding.
+This workflow compares brain endothelial cells (ECs) from Sturge-Weber syndrome (SWS) and Peri-SWS (Ctrl) tissue. It starts with a processed single-cell RNA-seq dataset and uses the original EC clusters and embedding.
 
 ## Repository structure
 
